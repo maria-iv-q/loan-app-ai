@@ -27,7 +27,7 @@ export class LoanCalculator extends BaseOrganism {
   }
 
   async setLoanAmount(amount: string | number): Promise<void> {
-    await this.amountInput.fillAmountInput(String(amount));
+    await this.amountInput.fill(String(amount));
     await this.amountInput.press('Tab');
   }
 
@@ -36,6 +36,7 @@ export class LoanCalculator extends BaseOrganism {
   }
 
   async expectError(): Promise<void> {
+    await expect(this.errorMessage).toBeVisible();
     await expect (this.errorMessage).toHaveText('Oops, something went wrong');
   }
 

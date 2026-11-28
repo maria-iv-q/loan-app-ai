@@ -6,7 +6,7 @@ export class TextInput extends BaseAtom {
     super(locator);
   }
 
-  async fillAmountInput(value: string): Promise<void> {
+  async fill(value: string): Promise<void> {
     await this.locator.fill(value);
 
   }
