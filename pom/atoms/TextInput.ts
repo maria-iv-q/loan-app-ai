@@ -8,6 +8,7 @@ export class TextInput extends BaseAtom {
 
   async fill(value: string): Promise<void> {
     await this.locator.fill(value);
+
   }
 
   async press(key: string): Promise<void> {

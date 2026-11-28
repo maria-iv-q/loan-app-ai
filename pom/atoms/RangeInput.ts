@@ -6,7 +6,7 @@ export class RangeInput extends BaseAtom {
     super(locator);
   }
 
-  async fill(value: string): Promise<void> {
-    await this.locator.fill(value);
+  async fill(value: string | number): Promise<void> {
+    await this.locator.fill(String(value));
   }
 }
